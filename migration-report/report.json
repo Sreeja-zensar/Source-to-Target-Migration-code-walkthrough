@@ -1,0 +1,1459 @@
+{
+  "outputId": "58733258-4dc0-4202-acfd-a97a3ba3cafa",
+  "jobId": "50b84ed1-9d31-48fd-8dfd-dfe5f2f88e86",
+  "generatedAt": "2026-12-18T10:55:56.971Z",
+  "pairId": "selenium-java+testng->playwright-ts",
+  "target": {
+    "id": "playwright-ts"
+  },
+  "transformerVersion": "0.1.0+48fbf08886f2+sp4",
+  "assets": [
+    {
+      "path": "pom.xml",
+      "action": "copy",
+      "result": "replaced_by_scaffold"
+    },
+    {
+      "path": "README.md",
+      "action": "copy",
+      "result": "copied"
+    },
+    {
+      "path": "src/test/resources/config.properties",
+      "action": "migrate",
+      "result": "migration_not_automated"
+    },
+    {
+      "path": "src/test/resources/db/data.sql",
+      "action": "migrate",
+      "result": "relocated",
+      "targetPath": "db/data.sql"
+    },
+    {
+      "path": "src/test/resources/db/schema.sql",
+      "action": "migrate",
+      "result": "relocated",
+      "targetPath": "db/schema.sql"
+    },
+    {
+      "path": "testng.xml",
+      "action": "migrate",
+      "result": "migration_not_automated"
+    }
+  ],
+  "report": {
+    "summary": {
+      "units": 12,
+      "byOutcome": {
+        "migrated": 12
+      },
+      "fromCache": 12,
+      "files": 27,
+      "completeFiles": 27,
+      "assetsCopied": 1,
+      "assetsRelocated": 2,
+      "byMethod": {
+        "rule": 1,
+        "rule+llm": 10,
+        "llm": 1
+      },
+      "reviewQueue": 0,
+      "approved": 0,
+      "humanDecisions": 10
+    },
+    "validation": {
+      "rounds": 0,
+      "retried": 0,
+      "fixedByRetry": 0,
+      "written": 0,
+      "writeFailed": 0
+    },
+    "cost": {
+      "run": {
+        "modelCalls": 0,
+        "usage": {
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "costUsd": 0
+      },
+      "budget": {
+        "allowed": true,
+        "breakerOpen": false,
+        "limitUsd": 25,
+        "spentUsd": 0,
+        "reservedUsd": 0,
+        "limitTokens": 2000000,
+        "spentTokens": 0,
+        "reservedTokens": 0,
+        "budgetWarning": false
+      },
+      "cache": {
+        "lookups": 1442,
+        "hits": 902,
+        "patternHits": 119,
+        "misses": 421,
+        "writes": 294,
+        "rejectedWrites": 0,
+        "errors": 1,
+        "estTokensSaved": 128914,
+        "unavailable": false,
+        "backend": "redis"
+      },
+      "byLayer": [
+        {
+          "layer": 1,
+          "name": "Client input",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls"
+        },
+        {
+          "layer": 2,
+          "name": "Ingestion & static analysis",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls (parsers)"
+        },
+        {
+          "layer": 3,
+          "name": "Cache-first lookup",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "12 unit(s) answered from the cache, no model call"
+        },
+        {
+          "layer": 4,
+          "name": "Retrieval & context",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls (retrieval and budgeting)"
+        },
+        {
+          "layer": 5,
+          "name": "Guardrails before the model",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls"
+        },
+        {
+          "layer": 6,
+          "name": "LLM orchestration",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "first answers"
+        },
+        {
+          "layer": 7,
+          "name": "Guardrails after the model",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls"
+        },
+        {
+          "layer": 8,
+          "name": "Transformation engine",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "1 unit(s) produced by rules, no model call"
+        },
+        {
+          "layer": 9,
+          "name": "Validation & feedback",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "feedback retries"
+        },
+        {
+          "layer": 10,
+          "name": "Output",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls"
+        }
+      ]
+    },
+    "rag": {
+      "configured": true,
+      "modelUnits": 0,
+      "groundedByRag": 0,
+      "cachedGroundedByRag": 2,
+      "itemsByDimension": {
+        "engineering": 1,
+        "framework": 2
+      }
+    },
+    "compile": {
+      "checked": true,
+      "compiles": false,
+      "files": 34,
+      "errors": 48,
+      "diagnostics": [
+        {
+          "path": "src/pages/BasePage.ts",
+          "line": 18,
+          "code": "TS2345",
+          "message": "Argument of type 'Locator' is not assignable to parameter of type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/BasePage.ts",
+          "line": 22,
+          "code": "TS2345",
+          "message": "Argument of type 'Locator' is not assignable to parameter of type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/BasePage.ts",
+          "line": 26,
+          "code": "TS2345",
+          "message": "Argument of type 'Locator' is not assignable to parameter of type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/BasePage.ts",
+          "line": 30,
+          "code": "TS2345",
+          "message": "Argument of type 'Locator' is not assignable to parameter of type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/BasePage.ts",
+          "line": 34,
+          "code": "TS2345",
+          "message": "Argument of type 'Locator' is not assignable to parameter of type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/CartPage.ts",
+          "line": 10,
+          "code": "TS7006",
+          "message": "Parameter 'page' implicitly has an 'any' type."
+        },
+        {
+          "path": "src/pages/CheckoutPage.ts",
+          "line": 14,
+          "code": "TS7006",
+          "message": "Parameter 'page' implicitly has an 'any' type."
+        },
+        {
+          "path": "src/pages/CheckoutPage.ts",
+          "line": 20,
+          "code": "TS7006",
+          "message": "Parameter 'firstName' implicitly has an 'any' type."
+        },
+        {
+          "path": "src/pages/CheckoutPage.ts",
+          "line": 20,
+          "code": "TS7006",
+          "message": "Parameter 'lastName' implicitly has an 'any' type."
+        },
+        {
+          "path": "src/pages/CheckoutPage.ts",
+          "line": 20,
+          "code": "TS7006",
+          "message": "Parameter 'postalCode' implicitly has an 'any' type."
+        },
+        {
+          "path": "src/pages/cart-page/CartPageQuestions.ts",
+          "line": 7,
+          "code": "TS2339",
+          "message": "Property 'all' does not exist on type 'Target'."
+        },
+        {
+          "path": "src/pages/cart-page/CartPageQuestions.ts",
+          "line": 14,
+          "code": "TS2339",
+          "message": "Property 'all' does not exist on type 'Target'."
+        },
+        {
+          "path": "src/pages/cart-page/CartPageTargets.ts",
+          "line": 5,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/cart-page/CartPageTargets.ts",
+          "line": 6,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/cart-page/CartPageTargets.ts",
+          "line": 7,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/cart-page/CartPageTargets.ts",
+          "line": 8,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 5,
+          "code": "TS2314",
+          "message": "Generic type 'Question<T>' requires 1 type argument(s)."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 6,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 8,
+          "code": "TS2314",
+          "message": "Generic type 'Question<T>' requires 1 type argument(s)."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 10,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 11,
+          "code": "TS2339",
+          "message": "Property 'parseDouble' does not exist on type 'NumberConstructor'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 11,
+          "code": "TS2339",
+          "message": "Property 'parseDouble' does not exist on type 'NumberConstructor'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 14,
+          "code": "TS2314",
+          "message": "Generic type 'Question<T>' requires 1 type argument(s)."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 15,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 17,
+          "code": "TS2314",
+          "message": "Generic type 'Question<T>' requires 1 type argument(s)."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 18,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 20,
+          "code": "TS2314",
+          "message": "Generic type 'Question<T>' requires 1 type argument(s)."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 22,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+          "line": 23,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 5,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 6,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 7,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 8,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 9,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 11,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 12,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 13,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 15,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+          "line": 16,
+          "code": "TS2322",
+          "message": "Type 'Locator' is not assignable to type 'Target'.   Type 'Locator' provides no match for the signature '(page: Page): Locator'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 5,
+          "code": "TS7006",
+          "message": "Parameter 'firstName' implicitly has an 'any' type."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 5,
+          "code": "TS7006",
+          "message": "Parameter 'lastName' implicitly has an 'any' type."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 5,
+          "code": "TS7006",
+          "message": "Parameter 'postalCode' implicitly has an 'any' type."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 8,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 9,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 10,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 16,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 21,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        },
+        {
+          "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+          "line": 26,
+          "code": "TS2339",
+          "message": "Property 'page' does not exist on type 'Page'."
+        }
+      ],
+      "missingModules": [],
+      "untypedPackages": [
+        "pg"
+      ],
+      "typedAgainstRunner": true,
+      "note": "Type-checked only: the files parse, their relative imports resolve and their types check against the installed runner's type definitions. No test was run here (see the sandbox result)."
+    },
+    "jobWarnings": [
+      {
+        "code": "DUPLICATE_PROJECT_COPY",
+        "path": "selenium-legacy-demo/",
+        "message": "\"selenium-legacy-demo/\" holds a second copy of the project; it was left out, so every file is migrated once."
+      },
+      {
+        "code": "SECRET_SUSPECTED",
+        "message": "Possible secret (credential-assignment); the value is not stored",
+        "path": "src/test/resources/config.properties",
+        "line": 11,
+        "rule": "credential-assignment"
+      },
+      {
+        "code": "SECRET_SUSPECTED",
+        "message": "Possible secret (credential-assignment); the value is not stored",
+        "path": "src/test/resources/config.properties",
+        "line": 14,
+        "rule": "credential-assignment"
+      },
+      {
+        "code": "DATASTORE_INFERRED",
+        "message": "A sql data store seems to be used (from profile:jdbc, src/test/resources/db/data.sql, src/test/resources/db/schema.sql); attach a backend connection to migrate its data"
+      }
+    ],
+    "warnings": [
+      {
+        "code": "OUTPUT_COMPILE_ERRORS",
+        "message": "The type check found 48 error(s) in the migrated project: see report.compile."
+      }
+    ],
+    "scaffold": {
+      "id": "playwright-ts",
+      "files": [
+        "package.json",
+        "playwright.config.ts",
+        "tsconfig.json",
+        ".env.example"
+      ],
+      "packagesAdded": [
+        "pg"
+      ],
+      "packagesUnknown": []
+    },
+    "designPattern": {
+      "requested": "screenplay",
+      "applied": "screenplay",
+      "label": "Screenplay",
+      "units": 0,
+      "passed": 0,
+      "failedStructure": 0,
+      "files": [
+        "src/screenplay/core.ts",
+        "src/screenplay/actors.ts",
+        "src/screenplay/abilities.ts",
+        "src/screenplay/tasks.ts",
+        "src/screenplay/interactions.ts",
+        "src/screenplay/questions.ts"
+      ]
+    },
+    "learning": {
+      "rules": 0,
+      "autoApplyRules": 0,
+      "unitsGuided": 0,
+      "unitsAutoFixed": 0
+    }
+  },
+  "units": [
+    {
+      "chunkId": "src/test/java/com/demo/base/BaseTest.java#BaseTest",
+      "sourcePath": "src/test/java/com/demo/base/BaseTest.java",
+      "unitName": "BaseTest",
+      "targetPath": "src/base/BaseTest.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "grounding": {
+        "references": 0,
+        "rag": 0,
+        "bySource": {}
+      },
+      "writeThrough": "skipped",
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/pages/BasePage.java#BasePage",
+      "sourcePath": "src/test/java/com/demo/pages/BasePage.java",
+      "unitName": "BasePage",
+      "targetPath": "src/pages/BasePage.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.58,
+      "grounding": {
+        "references": 3,
+        "rag": 0,
+        "bySource": {
+          "cache": 3
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-12-18T09:01:18.169Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/pages/CartPage.java#CartPage",
+      "sourcePath": "src/test/java/com/demo/pages/CartPage.java",
+      "unitName": "CartPage",
+      "targetPath": "src/pages/CartPage.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.58,
+      "grounding": {
+        "references": 3,
+        "rag": 0,
+        "bySource": {
+          "cache": 3
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-12-18T09:01:18.339Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/pages/CheckoutPage.java#CheckoutPage",
+      "sourcePath": "src/test/java/com/demo/pages/CheckoutPage.java",
+      "unitName": "CheckoutPage",
+      "targetPath": "src/pages/CheckoutPage.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.31,
+      "grounding": {
+        "references": 3,
+        "rag": 0,
+        "bySource": {
+          "cache": 3
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-12-18T09:01:18.491Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/pages/InventoryPage.java#InventoryPage",
+      "sourcePath": "src/test/java/com/demo/pages/InventoryPage.java",
+      "unitName": "InventoryPage",
+      "targetPath": "src/pages/InventoryPage.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.42,
+      "grounding": {
+        "references": 3,
+        "rag": 0,
+        "bySource": {
+          "cache": 3
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-12-02T08:49:41.879Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/pages/LoginPage.java#LoginPage",
+      "sourcePath": "src/test/java/com/demo/pages/LoginPage.java",
+      "unitName": "LoginPage",
+      "targetPath": "src/pages/LoginPage.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.71,
+      "grounding": {
+        "references": 5,
+        "rag": 0,
+        "bySource": {
+          "cache": 3,
+          "corpus": 2
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-11-19T07:55:54.950Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/tests/CheckoutTest.java#CheckoutTest",
+      "sourcePath": "src/test/java/com/demo/tests/CheckoutTest.java",
+      "unitName": "CheckoutTest",
+      "targetPath": "tests/CheckoutTest.spec.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.84,
+      "grounding": {
+        "references": 3,
+        "rag": 0,
+        "bySource": {
+          "cache": 3
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-11-19T07:55:57.190Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/tests/LoginTest.java#LoginTest",
+      "sourcePath": "src/test/java/com/demo/tests/LoginTest.java",
+      "unitName": "LoginTest",
+      "targetPath": "tests/LoginTest.spec.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.77,
+      "grounding": {
+        "references": 6,
+        "rag": 3,
+        "bySource": {
+          "cache": 1,
+          "knowledge-base:framework": 2,
+          "knowledge-base:engineering": 1,
+          "corpus": 2
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-11-19T07:55:59.692Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/tests/ProductTest.java#ProductTest",
+      "sourcePath": "src/test/java/com/demo/tests/ProductTest.java",
+      "unitName": "ProductTest",
+      "targetPath": "tests/ProductTest.spec.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.63,
+      "grounding": {
+        "references": 5,
+        "rag": 2,
+        "bySource": {
+          "cache": 2,
+          "knowledge-base:framework": 1,
+          "knowledge-base:engineering": 1,
+          "corpus": 1
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-11-19T07:56:01.328Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/utils/ConfigReader.java#ConfigReader",
+      "sourcePath": "src/test/java/com/demo/utils/ConfigReader.java",
+      "unitName": "ConfigReader",
+      "targetPath": "src/utils/ConfigReader.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.9,
+      "grounding": {
+        "references": 4,
+        "rag": 0,
+        "bySource": {
+          "cache": 3,
+          "corpus": 1
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-12-02T08:49:45.163Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/utils/DBUtil.java#DBUtil",
+      "sourcePath": "src/test/java/com/demo/utils/DBUtil.java",
+      "unitName": "DBUtil",
+      "targetPath": "src/utils/DBUtil.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.74,
+      "grounding": {
+        "references": 3,
+        "rag": 0,
+        "bySource": {
+          "cache": 3
+        }
+      },
+      "writeThrough": "skipped",
+      "human": {
+        "at": "2026-12-18T09:01:18.707Z",
+        "by": "d5b3d3f7-dc8b-4fab-ae8b-ff5d60370f20",
+        "kind": "approved"
+      },
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/demo/utils/WaitUtils.java#WaitUtils",
+      "sourcePath": "src/test/java/com/demo/utils/WaitUtils.java",
+      "unitName": "WaitUtils",
+      "targetPath": "src/utils/WaitUtils.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.95,
+      "grounding": {
+        "references": 4,
+        "rag": 0,
+        "bySource": {
+          "cache": 3,
+          "corpus": 1
+        }
+      },
+      "writeThrough": "skipped",
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": ".env.example",
+      "encoding": "utf8",
+      "bytes": 127,
+      "sha256": "a9751215d63c6d643508c3dc44f6a18dad8cded8ea513233dd45f904c2821e47",
+      "origin": "scaffold",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "db/data.sql",
+      "encoding": "utf8",
+      "bytes": 799,
+      "sha256": "37e91900a0bd3f1ace962e9853fc2d4785c61ab30052a586447f71ef4d9ec851",
+      "origin": "asset",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "db/schema.sql",
+      "encoding": "utf8",
+      "bytes": 645,
+      "sha256": "9539fbefb436d0739fa67a197f48edc06cdae3bedbd6829a2917d2faee43b946",
+      "origin": "asset",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "package.json",
+      "encoding": "utf8",
+      "bytes": 363,
+      "sha256": "f20caaa497f3e55150edc12790a2a3cdbcd536fc5527a2ed3c48b8dd2647c1ed",
+      "origin": "scaffold",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "playwright.config.ts",
+      "encoding": "utf8",
+      "bytes": 547,
+      "sha256": "5279ba6eef961b78f5c8980508979bc45a1cfb68f55e7811416fcf29f78a53b0",
+      "origin": "scaffold",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "README.md",
+      "encoding": "utf8",
+      "bytes": 4278,
+      "sha256": "80ec86f46d667347b33cccf323c895ff2de21cf59943aff600df4d7fed3296c3",
+      "origin": "asset",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/base/BaseTest.ts",
+      "encoding": "utf8",
+      "bytes": 411,
+      "sha256": "a643a770072887a44726570e06168cdf84882902f716972838f806a86b43bc81",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/base/BaseTest.java#BaseTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/base-page/BasePageQuestions.ts",
+      "encoding": "utf8",
+      "bytes": 654,
+      "sha256": "dd24126437b78e2228392705ddaf70d27728e2dcf17b7d1a5469f06c76056a14",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/BasePage.java#BasePage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/base-page/BasePageTargets.ts",
+      "encoding": "utf8",
+      "bytes": 219,
+      "sha256": "9d329e3ed7f16e3055b3c1a7a274dc0df984fa0f0488b0608556a677eb391186",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/BasePage.java#BasePage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/base-page/BasePageTasks.ts",
+      "encoding": "utf8",
+      "bytes": 860,
+      "sha256": "4971af1f087eb2f187b005d286bfcd0a397524de544253a2f5b70583d96a33d7",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/BasePage.java#BasePage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/BasePage.ts",
+      "encoding": "utf8",
+      "bytes": 1599,
+      "sha256": "5955ea92ab8426d1b742788cd3de4722e692a1f2f19adc00b260cda4badb2663",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/BasePage.java#BasePage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/cart-page/CartPageQuestions.ts",
+      "encoding": "utf8",
+      "bytes": 805,
+      "sha256": "6278736740b5c3835616c08ff70072365e55d0c11ab2b1c0aea6e593e891af49",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/CartPage.java#CartPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/cart-page/CartPageTargets.ts",
+      "encoding": "utf8",
+      "bytes": 434,
+      "sha256": "bc040217d3c2b8ec7b203b9c853503548463ec8c51111f1eb85611cb73f782bf",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/CartPage.java#CartPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/cart-page/CartPageTasks.ts",
+      "encoding": "utf8",
+      "bytes": 634,
+      "sha256": "1cc4373fc81bdf45d98961e2ace3fdfdbbfb28d0355de2a5d3497414e01101e1",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/CartPage.java#CartPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/CartPage.ts",
+      "encoding": "utf8",
+      "bytes": 904,
+      "sha256": "70f2970a67fc4a1f9ac279578b8f13a53a02d2c9878d88ed36c635ae459dbe33",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/CartPage.java#CartPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/checkout-page/CheckoutPageQuestions.ts",
+      "encoding": "utf8",
+      "bytes": 1488,
+      "sha256": "89cfc545039a8a480adac5df012fcacf3c513b6bdd9c7c2f70eb9e975686ac3b",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/CheckoutPage.java#CheckoutPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/checkout-page/CheckoutPageTargets.ts",
+      "encoding": "utf8",
+      "bytes": 879,
+      "sha256": "5440e09ee81338acac13ff12cd5b1a48c779b23a97d04a94b8221078c5c959a9",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/CheckoutPage.java#CheckoutPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/checkout-page/CheckoutPageTasks.ts",
+      "encoding": "utf8",
+      "bytes": 1318,
+      "sha256": "dbaa596e63906d176944dfa6876b2a0bb219f216db23a41c30b8abac636783d8",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/CheckoutPage.java#CheckoutPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/CheckoutPage.ts",
+      "encoding": "utf8",
+      "bytes": 1834,
+      "sha256": "b0840a9a1147dfdfec395745ab04c06ac458cbf236af1cdbb6645b3083d36238",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/CheckoutPage.java#CheckoutPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/inventory-page/InventoryPageQuestions.ts",
+      "encoding": "utf8",
+      "bytes": 2659,
+      "sha256": "10e9fd2c35ad54cefb959ae910b790eddf8ad7b790426172202eb67bf9dd7886",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/InventoryPage.java#InventoryPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/inventory-page/InventoryPageTargets.ts",
+      "encoding": "utf8",
+      "bytes": 1816,
+      "sha256": "5ae51c54e4be370a4493f6ac5947c6925101dba51b88e1a38b2d9628666bf917",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/InventoryPage.java#InventoryPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/inventory-page/InventoryPageTasks.ts",
+      "encoding": "utf8",
+      "bytes": 3735,
+      "sha256": "2fd3ce48056a88b4b61774d4aa67ce9836088ad1b47f6a121898d905857a658b",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/InventoryPage.java#InventoryPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/InventoryPage.ts",
+      "encoding": "utf8",
+      "bytes": 3436,
+      "sha256": "3e4be8474410994defd2cead79a82b52839f275d3ac51b2aecdfed798594aa3f",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/InventoryPage.java#InventoryPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/login-page/LoginPageQuestions.ts",
+      "encoding": "utf8",
+      "bytes": 728,
+      "sha256": "59b579366fe67429c998a77cdf3d52e457e368c84bfcf439e55e2f9ebc9d0c91",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/LoginPage.java#LoginPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/login-page/LoginPageTargets.ts",
+      "encoding": "utf8",
+      "bytes": 640,
+      "sha256": "a73f44c87b8762fa5ff55384ed2988baf5a55e95cf0029abafb2c8116857c11e",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/LoginPage.java#LoginPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/login-page/LoginPageTasks.ts",
+      "encoding": "utf8",
+      "bytes": 878,
+      "sha256": "dfb2cf93e79574e600292eb92364b22bef1a7a12efa5b0c1798a5d54e620371d",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/LoginPage.java#LoginPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/LoginPage.ts",
+      "encoding": "utf8",
+      "bytes": 1309,
+      "sha256": "9d292ce2cfebfa1903e9e4baf700954b0e90b5ebd30dbfb61676972afe2dad46",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/pages/LoginPage.java#LoginPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/abilities.ts",
+      "encoding": "utf8",
+      "bytes": 916,
+      "sha256": "4d26679700354d92118b5ddee465bb349e7c443ce204f141a3339ee1ba04d00b",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/actors.ts",
+      "encoding": "utf8",
+      "bytes": 1767,
+      "sha256": "e26774684f78622eced7140ae9f7c2a5852cc8a710716fba84e70eafa72cc451",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/core.ts",
+      "encoding": "utf8",
+      "bytes": 1058,
+      "sha256": "c7cb0a2ec561f2b91b7693acd90a9d0aba84b5005d1775ff5e2319a653127a8d",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/interactions.ts",
+      "encoding": "utf8",
+      "bytes": 930,
+      "sha256": "d8835aac36abf8e8298579201b7d79cd93aa36741118a7cc3fc6765206ba15a8",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/questions.ts",
+      "encoding": "utf8",
+      "bytes": 948,
+      "sha256": "4876b0877b336f400426caaba985d3f972b93ebb93d81de1e64e7314847357d1",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/tasks.ts",
+      "encoding": "utf8",
+      "bytes": 512,
+      "sha256": "22a35935e10d76a1b554779275efa4acfb82a3575bbe21f194fb8c73813bf54d",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/utils/ConfigReader.ts",
+      "encoding": "utf8",
+      "bytes": 2101,
+      "sha256": "ee400b7a7a1bd7c0076bbe4aeb8637d2dc1679d97ec2b2a3c7b83241f0e25b36",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/utils/ConfigReader.java#ConfigReader"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/utils/DBUtil.ts",
+      "encoding": "utf8",
+      "bytes": 4370,
+      "sha256": "f24d8d47c7eb40150d853ca8a8ff079760190267cc071b1e1619a771dd01d6e7",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/utils/DBUtil.java#DBUtil"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/utils/WaitUtils.ts",
+      "encoding": "utf8",
+      "bytes": 1060,
+      "sha256": "baa224526fb8b5beb25cd20ee6d40be205080d05e8740f2c3f058b727e1fb2ba",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/utils/WaitUtils.java#WaitUtils"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/CheckoutTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 2111,
+      "sha256": "9b4952673a516cc6f77f781a1c2594e0278e84e836a2705c0cb728f988e7967a",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/tests/CheckoutTest.java#CheckoutTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/LoginTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 2325,
+      "sha256": "cafaf17fc2770c8e306cfc39d40ae4c711030c64b3f2370744907ef922ef2b2c",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/tests/LoginTest.java#LoginTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/ProductTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 2346,
+      "sha256": "5fd71b4202b33c52fd3a28c6e9af785124307b11496af283a5cfa5eb08034588",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/demo/tests/ProductTest.java#ProductTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tsconfig.json",
+      "encoding": "utf8",
+      "bytes": 316,
+      "sha256": "ef74f461e32ad75ef5704d3a3ac73ae3fab6eef146a17e8a00d20ff07c0eab46",
+      "origin": "scaffold",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    }
+  ]
+}

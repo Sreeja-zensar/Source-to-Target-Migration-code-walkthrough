@@ -1,0 +1,898 @@
+{
+  "outputId": "25b45ef6-a59d-4da5-8e6a-2b744cd6c511",
+  "jobId": "20656da2-763d-4475-b6e2-5db6cd5ca4fc",
+  "generatedAt": "2026-12-18T09:15:12.412Z",
+  "pairId": "selenium-java+testng->playwright-ts",
+  "target": {
+    "id": "playwright-ts"
+  },
+  "transformerVersion": "0.1.0+48fbf08886f2+sp4",
+  "assets": [
+    {
+      "path": "pom.xml",
+      "action": "copy",
+      "result": "replaced_by_scaffold"
+    },
+    {
+      "path": "README.md",
+      "action": "copy",
+      "result": "copied"
+    },
+    {
+      "path": "testng.xml",
+      "action": "migrate",
+      "result": "migration_not_automated"
+    }
+  ],
+  "report": {
+    "summary": {
+      "units": 9,
+      "byOutcome": {
+        "migrated": 4,
+        "kept": 5
+      },
+      "fromCache": 3,
+      "files": 10,
+      "completeFiles": 10,
+      "assetsCopied": 1,
+      "assetsRelocated": 0,
+      "byMethod": {
+        "rule": 1,
+        "rule+llm": 3,
+        "none": 5
+      },
+      "reviewQueue": 0,
+      "approved": 0,
+      "humanDecisions": 0
+    },
+    "validation": {
+      "rounds": 0,
+      "retried": 0,
+      "fixedByRetry": 0,
+      "written": 1,
+      "writeFailed": 0
+    },
+    "cost": {
+      "run": {
+        "modelCalls": 1,
+        "usage": {
+          "inputTokens": 3936,
+          "outputTokens": 281,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0
+        },
+        "costUsd": 0.026705
+      },
+      "budget": {
+        "allowed": true,
+        "breakerOpen": false,
+        "limitUsd": 25,
+        "spentUsd": 0.026705,
+        "reservedUsd": 0,
+        "limitTokens": 2000000,
+        "spentTokens": 4217,
+        "reservedTokens": 0,
+        "budgetWarning": false
+      },
+      "cache": {
+        "lookups": 1304,
+        "hits": 811,
+        "patternHits": 97,
+        "misses": 396,
+        "writes": 256,
+        "rejectedWrites": 0,
+        "errors": 1,
+        "estTokensSaved": 107451,
+        "unavailable": false,
+        "backend": "redis"
+      },
+      "byLayer": [
+        {
+          "layer": 1,
+          "name": "Client input",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls"
+        },
+        {
+          "layer": 2,
+          "name": "Ingestion & static analysis",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls (parsers)"
+        },
+        {
+          "layer": 3,
+          "name": "Cache-first lookup",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "3 unit(s) answered from the cache, no model call"
+        },
+        {
+          "layer": 4,
+          "name": "Retrieval & context",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls (retrieval and budgeting)"
+        },
+        {
+          "layer": 5,
+          "name": "Guardrails before the model",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls"
+        },
+        {
+          "layer": 6,
+          "name": "LLM orchestration",
+          "modelCalls": 1,
+          "costUsd": 0.026705,
+          "note": "first answers"
+        },
+        {
+          "layer": 7,
+          "name": "Guardrails after the model",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls"
+        },
+        {
+          "layer": 8,
+          "name": "Transformation engine",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "1 unit(s) produced by rules, no model call"
+        },
+        {
+          "layer": 9,
+          "name": "Validation & feedback",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "feedback retries"
+        },
+        {
+          "layer": 10,
+          "name": "Output",
+          "modelCalls": 0,
+          "costUsd": 0,
+          "note": "no model calls"
+        }
+      ]
+    },
+    "rag": {
+      "configured": true,
+      "modelUnits": 1,
+      "groundedByRag": 1,
+      "cachedGroundedByRag": 0,
+      "itemsByDimension": {
+        "engineering": 1
+      }
+    },
+    "compile": {
+      "checked": true,
+      "compiles": true,
+      "files": 22,
+      "errors": 0,
+      "diagnostics": [],
+      "missingModules": [],
+      "untypedPackages": [],
+      "typedAgainstRunner": true,
+      "note": "Type-checked only: the files parse, their relative imports resolve and their types check against the installed runner's type definitions. No test was run here (see the sandbox result)."
+    },
+    "jobWarnings": [],
+    "warnings": [],
+    "scaffold": {
+      "id": "playwright-ts",
+      "files": [
+        "package.json",
+        "playwright.config.ts",
+        "tsconfig.json",
+        ".env.example"
+      ],
+      "packagesAdded": [],
+      "packagesUnknown": []
+    },
+    "designPattern": {
+      "requested": "screenplay",
+      "applied": "screenplay",
+      "label": "Screenplay",
+      "units": 0,
+      "passed": 0,
+      "failedStructure": 0,
+      "files": [
+        "src/screenplay/core.ts",
+        "src/screenplay/actors.ts",
+        "src/screenplay/abilities.ts",
+        "src/screenplay/tasks.ts",
+        "src/screenplay/interactions.ts",
+        "src/screenplay/questions.ts"
+      ]
+    },
+    "learning": {
+      "rules": 0,
+      "autoApplyRules": 0,
+      "unitsGuided": 0,
+      "unitsAutoFixed": 0
+    },
+    "kept": {
+      "units": 5,
+      "mode": "placeholder",
+      "files": [
+        "legacy/README.md",
+        "legacy/src/test/java/com/example/hmi/tests/plant/ConveyorPlcTest.java",
+        "legacy/src/test/java/com/example/hmi/tests/plant/HandheldBluetoothTest.java",
+        "legacy/src/test/java/com/example/hmi/tests/plant/LegacyConsoleLaunchTest.java",
+        "legacy/src/test/java/com/example/hmi/tests/plant/MainframeOrderTest.java",
+        "legacy/src/test/java/com/example/hmi/tests/plant/ScaleUsbTest.java",
+        "tests/plant/ConveyorPlcTest.spec.ts",
+        "tests/plant/HandheldBluetoothTest.spec.ts",
+        "tests/plant/LegacyConsoleLaunchTest.spec.ts",
+        "tests/plant/MainframeOrderTest.spec.ts",
+        "tests/plant/ScaleUsbTest.spec.ts"
+      ],
+      "byLabel": {
+        "Talks to a PLC (Modbus)": 1,
+        "Talks to a Bluetooth device": 1,
+        "Java WebStart app": 1,
+        "Mainframe terminal (3270)": 1,
+        "Talks to a USB device": 1
+      }
+    }
+  },
+  "units": [
+    {
+      "chunkId": "src/test/java/com/example/hmi/base/BaseTest.java#BaseTest",
+      "sourcePath": "src/test/java/com/example/hmi/base/BaseTest.java",
+      "unitName": "BaseTest",
+      "targetPath": "src/base/BaseTest.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "grounding": {
+        "references": 0,
+        "rag": 0,
+        "bySource": {}
+      },
+      "writeThrough": "skipped",
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/example/hmi/pages/InventoryPage.java#InventoryPage",
+      "sourcePath": "src/test/java/com/example/hmi/pages/InventoryPage.java",
+      "unitName": "InventoryPage",
+      "targetPath": "src/pages/InventoryPage.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.7,
+      "grounding": {
+        "references": 7,
+        "rag": 0,
+        "bySource": {
+          "cache": 3,
+          "corpus": 4
+        }
+      },
+      "writeThrough": "skipped",
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/example/hmi/pages/LoginPage.java#LoginPage",
+      "sourcePath": "src/test/java/com/example/hmi/pages/LoginPage.java",
+      "unitName": "LoginPage",
+      "targetPath": "src/pages/LoginPage.ts",
+      "outcome": "migrated",
+      "status": "cached",
+      "source": "cache",
+      "method": "rule+llm",
+      "fromCache": true,
+      "attempts": 0,
+      "problems": [],
+      "confidence": 0.64,
+      "grounding": {
+        "references": 7,
+        "rag": 0,
+        "bySource": {
+          "cache": 3,
+          "corpus": 4
+        }
+      },
+      "writeThrough": "skipped",
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": null,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/example/hmi/tests/LoginTest.java#LoginTest",
+      "sourcePath": "src/test/java/com/example/hmi/tests/LoginTest.java",
+      "unitName": "LoginTest",
+      "targetPath": "tests/LoginTest.spec.ts",
+      "outcome": "migrated",
+      "status": "transformed",
+      "source": "model",
+      "method": "rule+llm",
+      "fromCache": false,
+      "attempts": 1,
+      "validationPassed": true,
+      "problems": [],
+      "confidence": 0.96,
+      "grounding": {
+        "references": 5,
+        "rag": 1,
+        "bySource": {
+          "cache-pattern": 1,
+          "cache": 2,
+          "knowledge-base:engineering": 1,
+          "corpus:testng/lifecycle-and-assertions.md": 1
+        }
+      },
+      "writeThrough": "written",
+      "verification": {
+        "typed": true,
+        "compiled": true,
+        "behaviour": true,
+        "tests": false,
+        "verified": true
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/example/hmi/tests/plant/ConveyorPlcTest.java#ConveyorPlcTest",
+      "sourcePath": "src/test/java/com/example/hmi/tests/plant/ConveyorPlcTest.java",
+      "unitName": "ConveyorPlcTest",
+      "outcome": "kept",
+      "status": "skipped",
+      "source": "none",
+      "fromCache": false,
+      "attempts": 0,
+      "problems": [],
+      "reason": "out_of_reach",
+      "grounding": {
+        "references": 0,
+        "rag": 0,
+        "bySource": {}
+      },
+      "writeThrough": "skipped",
+      "kept": {
+        "label": "Talks to a PLC (Modbus)",
+        "reason": "talks to a PLC or controller over Modbus",
+        "matches": [
+          "com.ghgande.j2mod"
+        ],
+        "legacyPath": "legacy/src/test/java/com/example/hmi/tests/plant/ConveyorPlcTest.java",
+        "placeholderPath": "tests/plant/ConveyorPlcTest.spec.ts"
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/example/hmi/tests/plant/HandheldBluetoothTest.java#HandheldBluetoothTest",
+      "sourcePath": "src/test/java/com/example/hmi/tests/plant/HandheldBluetoothTest.java",
+      "unitName": "HandheldBluetoothTest",
+      "outcome": "kept",
+      "status": "skipped",
+      "source": "none",
+      "fromCache": false,
+      "attempts": 0,
+      "problems": [],
+      "reason": "out_of_reach",
+      "grounding": {
+        "references": 0,
+        "rag": 0,
+        "bySource": {}
+      },
+      "writeThrough": "skipped",
+      "kept": {
+        "label": "Talks to a Bluetooth device",
+        "reason": "talks to a Bluetooth device",
+        "matches": [
+          "javax.bluetooth"
+        ],
+        "legacyPath": "legacy/src/test/java/com/example/hmi/tests/plant/HandheldBluetoothTest.java",
+        "placeholderPath": "tests/plant/HandheldBluetoothTest.spec.ts"
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/example/hmi/tests/plant/LegacyConsoleLaunchTest.java#LegacyConsoleLaunchTest",
+      "sourcePath": "src/test/java/com/example/hmi/tests/plant/LegacyConsoleLaunchTest.java",
+      "unitName": "LegacyConsoleLaunchTest",
+      "outcome": "kept",
+      "status": "skipped",
+      "source": "none",
+      "fromCache": false,
+      "attempts": 0,
+      "problems": [],
+      "reason": "out_of_reach",
+      "grounding": {
+        "references": 0,
+        "rag": 0,
+        "bySource": {}
+      },
+      "writeThrough": "skipped",
+      "kept": {
+        "label": "Java WebStart app",
+        "reason": "launches a Java WebStart application (.jnlp)",
+        "matches": [
+          "javaws"
+        ],
+        "legacyPath": "legacy/src/test/java/com/example/hmi/tests/plant/LegacyConsoleLaunchTest.java",
+        "placeholderPath": "tests/plant/LegacyConsoleLaunchTest.spec.ts"
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/example/hmi/tests/plant/MainframeOrderTest.java#MainframeOrderTest",
+      "sourcePath": "src/test/java/com/example/hmi/tests/plant/MainframeOrderTest.java",
+      "unitName": "MainframeOrderTest",
+      "outcome": "kept",
+      "status": "skipped",
+      "source": "none",
+      "fromCache": false,
+      "attempts": 0,
+      "problems": [],
+      "reason": "out_of_reach",
+      "grounding": {
+        "references": 0,
+        "rag": 0,
+        "bySource": {}
+      },
+      "writeThrough": "skipped",
+      "kept": {
+        "label": "Mainframe terminal (3270)",
+        "reason": "drives a mainframe green-screen terminal (3270)",
+        "matches": [
+          "tn3270"
+        ],
+        "legacyPath": "legacy/src/test/java/com/example/hmi/tests/plant/MainframeOrderTest.java",
+        "placeholderPath": "tests/plant/MainframeOrderTest.spec.ts"
+      }
+    },
+    {
+      "chunkId": "src/test/java/com/example/hmi/tests/plant/ScaleUsbTest.java#ScaleUsbTest",
+      "sourcePath": "src/test/java/com/example/hmi/tests/plant/ScaleUsbTest.java",
+      "unitName": "ScaleUsbTest",
+      "outcome": "kept",
+      "status": "skipped",
+      "source": "none",
+      "fromCache": false,
+      "attempts": 0,
+      "problems": [],
+      "reason": "out_of_reach",
+      "grounding": {
+        "references": 0,
+        "rag": 0,
+        "bySource": {}
+      },
+      "writeThrough": "skipped",
+      "kept": {
+        "label": "Talks to a USB device",
+        "reason": "talks to a USB device",
+        "matches": [
+          "org.usb4java"
+        ],
+        "legacyPath": "legacy/src/test/java/com/example/hmi/tests/plant/ScaleUsbTest.java",
+        "placeholderPath": "tests/plant/ScaleUsbTest.spec.ts"
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": ".env.example",
+      "encoding": "utf8",
+      "bytes": 127,
+      "sha256": "a9751215d63c6d643508c3dc44f6a18dad8cded8ea513233dd45f904c2821e47",
+      "origin": "scaffold",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "legacy/README.md",
+      "encoding": "utf8",
+      "bytes": 1474,
+      "sha256": "bbb47a78c56b0825cae9919bf7902a9558162805c3a7eefd859f60a689c8d57f",
+      "origin": "kept",
+      "language": null,
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/ConveyorPlcTest.java#ConveyorPlcTest",
+        "src/test/java/com/example/hmi/tests/plant/HandheldBluetoothTest.java#HandheldBluetoothTest",
+        "src/test/java/com/example/hmi/tests/plant/LegacyConsoleLaunchTest.java#LegacyConsoleLaunchTest",
+        "src/test/java/com/example/hmi/tests/plant/MainframeOrderTest.java#MainframeOrderTest",
+        "src/test/java/com/example/hmi/tests/plant/ScaleUsbTest.java#ScaleUsbTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "legacy/src/test/java/com/example/hmi/tests/plant/ConveyorPlcTest.java",
+      "encoding": "utf8",
+      "bytes": 977,
+      "sha256": "51c9b9728d17c824ff3b841f9f7ba2418cf5f1574191417b00ed12e9ccb5ca6a",
+      "origin": "kept",
+      "language": null,
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/ConveyorPlcTest.java#ConveyorPlcTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "legacy/src/test/java/com/example/hmi/tests/plant/HandheldBluetoothTest.java",
+      "encoding": "utf8",
+      "bytes": 879,
+      "sha256": "121b437abae66dfb585104db4a9ff002cff30ce889f1e1aee8e6823f285652b4",
+      "origin": "kept",
+      "language": null,
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/HandheldBluetoothTest.java#HandheldBluetoothTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "legacy/src/test/java/com/example/hmi/tests/plant/LegacyConsoleLaunchTest.java",
+      "encoding": "utf8",
+      "bytes": 680,
+      "sha256": "f0ce2cf3cf12ce46367a0c96e44c35ec318ddb82ad065d42b49945d35eaf04db",
+      "origin": "kept",
+      "language": null,
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/LegacyConsoleLaunchTest.java#LegacyConsoleLaunchTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "legacy/src/test/java/com/example/hmi/tests/plant/MainframeOrderTest.java",
+      "encoding": "utf8",
+      "bytes": 1527,
+      "sha256": "c6fdd3c579282b1d596b9749fc2f99c96b0675d9df5ce5d5449c3e9e48c89bbe",
+      "origin": "kept",
+      "language": null,
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/MainframeOrderTest.java#MainframeOrderTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "legacy/src/test/java/com/example/hmi/tests/plant/ScaleUsbTest.java",
+      "encoding": "utf8",
+      "bytes": 1160,
+      "sha256": "2a75ee5a4b4b85fa071957b0784dcc2cdd1090e8ed668e9819d4e76e5e003f72",
+      "origin": "kept",
+      "language": null,
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/ScaleUsbTest.java#ScaleUsbTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "package.json",
+      "encoding": "utf8",
+      "bytes": 295,
+      "sha256": "c8f48cabda4c0db099b511e5a9a474c41fe7a023edde97eb0a37be67e1f6161d",
+      "origin": "scaffold",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "playwright.config.ts",
+      "encoding": "utf8",
+      "bytes": 547,
+      "sha256": "5279ba6eef961b78f5c8980508979bc45a1cfb68f55e7811416fcf29f78a53b0",
+      "origin": "scaffold",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "README.md",
+      "encoding": "utf8",
+      "bytes": 534,
+      "sha256": "67342c25c35c82d78c063b754322aaa6e47b60cb7565e2e5961562c6b7ffd10b",
+      "origin": "asset",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/base/BaseTest.ts",
+      "encoding": "utf8",
+      "bytes": 421,
+      "sha256": "17ef0566dc7610b997cd434d0aadbc6b10fa8d94042967796f6abe66262631f8",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/base/BaseTest.java#BaseTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/inventory-page/InventoryPageQuestions.ts",
+      "encoding": "utf8",
+      "bytes": 1036,
+      "sha256": "254b3ab6f52dc4540f6f72f12b03a1b0bfe95af0d3a8edd206fa0053e268f412",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/pages/InventoryPage.java#InventoryPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/inventory-page/InventoryPageTargets.ts",
+      "encoding": "utf8",
+      "bytes": 426,
+      "sha256": "eff32ec72cc0cc524a5c96bd3414fe4271b714a0daf6fdfd81b1f9bf29ac3bef",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/pages/InventoryPage.java#InventoryPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/inventory-page/InventoryPageTasks.ts",
+      "encoding": "utf8",
+      "bytes": 497,
+      "sha256": "36cf015474a14a4a8003bffb5744ed11ae0a013b8332b9c02b97e9026fef6de5",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/pages/InventoryPage.java#InventoryPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/InventoryPage.ts",
+      "encoding": "utf8",
+      "bytes": 1149,
+      "sha256": "6a00af4aa9335f92370630a6c0521cff27fd03832aa3b730173bf9132c9ee94d",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/pages/InventoryPage.java#InventoryPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/login-page/LoginPageQuestions.ts",
+      "encoding": "utf8",
+      "bytes": 487,
+      "sha256": "62790883c7f50064f5c4d94a989d7caf06e813eb51d45fb174f0d1726d14f982",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/pages/LoginPage.java#LoginPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/login-page/LoginPageTargets.ts",
+      "encoding": "utf8",
+      "bytes": 537,
+      "sha256": "bef9db72fedf659229fad65b1a230d47cabd91e791f554050c30075229251f2c",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/pages/LoginPage.java#LoginPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/login-page/LoginPageTasks.ts",
+      "encoding": "utf8",
+      "bytes": 559,
+      "sha256": "c311360bdb57e23fc1b2d3aa3e012281a44194773be9aa087d407a76d8613c90",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/pages/LoginPage.java#LoginPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/pages/LoginPage.ts",
+      "encoding": "utf8",
+      "bytes": 813,
+      "sha256": "e6e1d40b74520de0789a483d785050056fbb081e47259c2bfa1bed8c31f34996",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/pages/LoginPage.java#LoginPage"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/abilities.ts",
+      "encoding": "utf8",
+      "bytes": 916,
+      "sha256": "4d26679700354d92118b5ddee465bb349e7c443ce204f141a3339ee1ba04d00b",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/actors.ts",
+      "encoding": "utf8",
+      "bytes": 1767,
+      "sha256": "e26774684f78622eced7140ae9f7c2a5852cc8a710716fba84e70eafa72cc451",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/core.ts",
+      "encoding": "utf8",
+      "bytes": 1058,
+      "sha256": "c7cb0a2ec561f2b91b7693acd90a9d0aba84b5005d1775ff5e2319a653127a8d",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/interactions.ts",
+      "encoding": "utf8",
+      "bytes": 930,
+      "sha256": "d8835aac36abf8e8298579201b7d79cd93aa36741118a7cc3fc6765206ba15a8",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/questions.ts",
+      "encoding": "utf8",
+      "bytes": 948,
+      "sha256": "4876b0877b336f400426caaba985d3f972b93ebb93d81de1e64e7314847357d1",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "src/screenplay/tasks.ts",
+      "encoding": "utf8",
+      "bytes": 512,
+      "sha256": "22a35935e10d76a1b554779275efa4acfb82a3575bbe21f194fb8c73813bf54d",
+      "origin": "scaffold",
+      "language": "typescript",
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/LoginTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 1098,
+      "sha256": "08c87171cb69c4bff019a4dbc3b992fb41665810a0447ceda0a7062998e352f0",
+      "origin": "migrated",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/tests/LoginTest.java#LoginTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/plant/ConveyorPlcTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 482,
+      "sha256": "eb49b929db2c6f323f969928fc434c7522a56a9a4bf88138ebf21fe5890a112b",
+      "origin": "kept",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/ConveyorPlcTest.java#ConveyorPlcTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/plant/HandheldBluetoothTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 478,
+      "sha256": "38774184c84f9f8ad7f6f92d351f0995de8fe57affe00b480a67033f3f26a2b8",
+      "origin": "kept",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/HandheldBluetoothTest.java#HandheldBluetoothTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/plant/LegacyConsoleLaunchTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 508,
+      "sha256": "365e4be447506b6184b62ed94990fec510557255a1340e86096730c0addfad9c",
+      "origin": "kept",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/LegacyConsoleLaunchTest.java#LegacyConsoleLaunchTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/plant/MainframeOrderTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 499,
+      "sha256": "4bbd8921384951ef5bb594f29904c98988b7aaa3ffebf1585bcb4768396f2913",
+      "origin": "kept",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/MainframeOrderTest.java#MainframeOrderTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tests/plant/ScaleUsbTest.spec.ts",
+      "encoding": "utf8",
+      "bytes": 444,
+      "sha256": "9a9fe01f88b43c6b4600e1f538cbeed7d3cbf972c1aaff1d3ed6523887b87c76",
+      "origin": "kept",
+      "language": "typescript",
+      "units": [
+        "src/test/java/com/example/hmi/tests/plant/ScaleUsbTest.java#ScaleUsbTest"
+      ],
+      "complete": true,
+      "needsReview": false
+    },
+    {
+      "path": "tsconfig.json",
+      "encoding": "utf8",
+      "bytes": 316,
+      "sha256": "ef74f461e32ad75ef5704d3a3ac73ae3fab6eef146a17e8a00d20ff07c0eab46",
+      "origin": "scaffold",
+      "language": null,
+      "units": [],
+      "complete": true,
+      "needsReview": false
+    }
+  ]
+}
